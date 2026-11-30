@@ -1,14 +1,30 @@
 {
- "version": 1795782953,
- "updatedAt": "2026-11-27T12:35:53.819Z",
+ "version": 1796008665,
+ "updatedAt": "2026-11-30T03:17:45.638Z",
  "ops": [
   {
-   "id": "9796b50103968665245295df62b8a83e",
-   "u": "2b28a262b7245b0593c80c8d93646a6a",
-   "type": "skin_give",
-   "amount": 0,
-   "skin": "granny",
-   "t": 1795782953
+   "id": "c0c0d9e6de0d648689979325f87fcf21",
+   "u": "af655945538339a130b9a18400a7fb5b",
+   "type": "coins",
+   "amount": 400,
+   "skin": "",
+   "t": 1796008665
+  },
+  {
+   "id": "44efe50671630f074b08dd7dd3bfa00f",
+   "u": "74db5562abfdc0957f2732631f05e0ee",
+   "type": "coins",
+   "amount": 200,
+   "skin": "",
+   "t": 1796008665
+  },
+  {
+   "id": "d08a09481625697256609e79d6b4cbd2",
+   "u": "bdc32a9482a0997520545b161368c211",
+   "type": "coins",
+   "amount": 150,
+   "skin": "",
+   "t": 1796008665
   }
  ],
  "codes": [],
